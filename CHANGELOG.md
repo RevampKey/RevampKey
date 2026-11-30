@@ -5,6 +5,28 @@ All notable changes to RevampKey will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.7.6] - 2026-11-30
+
+### Added
+- Teams have a dedicated screen in the sidebar, with a Work board for updates and archived team chats kept in Settings.
+- Team gallery templates show the tools they will use before you hire them.
+- Shared memory carries useful facts between conversations, learns helpful habits, and shows when a memory is saved.
+- Teams can wake on a schedule, run scripts that use tools, and pause for approval.
+- Team screens can select, cut, copy, paste, print and download their contents; teams can also save web images directly to their rows.
+
+### Changed
+- Independent team steps can run at the same time, so work finishes sooner.
+- Large team instructions stay available within a fixed context limit; when content is cut, the team is told how to read the rest.
+- Team updates appear as clear activity lines that open the Work board.
+- The title bar and More menu are easier to scan, and clicking a popup button keeps agent mode selected.
+
+### Fixed
+- Memory learning and summaries recover when a model has no usable answer, and Gemini conversations continue correctly after an assistant response.
+- Empty model replies are retried briefly before they are reported as failures.
+- Team scripts handle tool calls, waits and approvals more consistently, and no longer lose rows or stop inaccurately.
+- The chat draft and caret stay with the right conversation, and browser tabs recover when a connection drops.
+- Logs keep authentication secrets and user content private.
+
 ## [3.7.5] - 2026-11-30
 
 ### Added
