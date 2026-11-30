@@ -5,6 +5,30 @@ All notable changes to RevampKey will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.7.5] - 2026-11-30
+
+### Added
+- Teams have their own row and screen in the sidebar, with archived team chats kept in Settings.
+- Team updates open the Work board, where you can see what each team is doing.
+- Team gallery templates show the tools they will use before you hire them.
+- Memory can be shared across conversations, learns useful habits as you work, and shows when it is saved.
+- Teams can wake at a set UTC time, run scripts that call tools, and pause a script for your approval.
+- Save web images directly into team rows to show them on a team's screen.
+
+### Changed
+- Team screens can print and download their contents.
+- Command activity lines explain what a command is for, fold background work into the timeline, and keep long commands and output contained.
+- Team chats no longer appear as unfinished app setup.
+- Independent team steps run at the same time, so work finishes sooner.
+
+### Fixed
+- Popup buttons keep agent mode selected, and the chat caret returns correctly when focus moves more than once.
+- Drafts stay with their own conversation, and long-running commands stop showing as actively running after moving to the background.
+- A dead browser tab is rebuilt instead of failing every new tab.
+- Sensitive values and user content are scrubbed from logs.
+- Scripts save their inputs and results reliably, stop honestly, and handle tool calls, waits and approvals more consistently.
+- The runtime handles content-filter refusals and no longer ends a turn while a team job is open.
+
 ## [3.7.4] - 2026-11-30
 
 ### Added
